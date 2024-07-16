@@ -53,7 +53,7 @@ const MainNavBarComponent =()=>{
                 
                     {/*<!-- website logo -->*/}
                     <TopExtraNavComponent isFixed={isFixed}/>
-                    <div className='container logo_middle clearfix' style={{display:isFixed!==null?'none':'block', height:"20px"}}>
+                    <div className='container logo_middle clearfix' style={{display:isFixed!==null?'none':'block', height:"100px"}}>
                         <div className="logo-header mostion logo-dark">
                             <a >
                                 <img src='/images/logo/aplogo.png' alt="logo" /> 

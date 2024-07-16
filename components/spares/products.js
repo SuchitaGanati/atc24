@@ -4,14 +4,20 @@ export const products = {
             title:'1',
             thumImg:'',
             desc:'fghfgh',
-            descImg:''
+            descImg:[
+                '',
+                ''
+            ]
         },
         
         {
             title:'2',
             thumImg:'',
             desc:'sdfsdfgfthg',
-            descImg:''
+            descImg:[
+                '',
+                ''
+            ]
         },
     ],
     
@@ -20,13 +26,28 @@ export const products = {
             title:'1',
             thumImg:'',
             desc:'',
-            descImg:''
+            descImg:[
+                '',
+                ''
+            ]
         },
         {
             title:'5',
             thumImg:'',
             desc:'sdfsd',
-            descImg:''
+            descImg:[
+                '',
+                ''
+            ]
+        },
+        {
+            title:'33',
+            thumImg:'',
+            desc:'sdfsd',
+            descImg:[
+                '',
+                ''
+            ]
         },
 
     ],
