@@ -3956,7 +3956,7 @@ text-decoration: underline;
     }
     
     .get-class .ant-btn-primary {
-        background-color: #1f445b;
+        background-color: #517c97;
         width: 430px;
     }
     .get-class .anticon {
@@ -4804,6 +4804,12 @@ background-color: #fff;
 .ic-le {
     padding-left: 10px;
     font-size: 25px;
+    color: #1f445b;
+}
+
+.ic-info {
+    padding-left: 10px;
+    /* font-size: 25px; */
     color: #1f445b;
 }
 .mini_head_block img {

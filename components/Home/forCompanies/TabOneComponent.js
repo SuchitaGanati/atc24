@@ -83,7 +83,7 @@ function TabOneComponent(
                   <h2 >{company.companyName}</h2>
                   <p >{company.companydesc}
                   <div className={`${styles.read_class} read-cl `}>
-                  <Button onClick={() => handleSubMenuClick(x.menuId, x.routeName, company.companyName)}>Read More</Button>
+                    <Button onClick={() => handleSubMenuClick(x.menuId, x.routeName, company.companyName)}>Read More</Button>
                   </div>
                   </p>
                 </div>
