@@ -7,44 +7,75 @@ const VisionComponent = () => {
     <div className={`${styles.dif_class} diff-class`}>
     <div className='container'>
         <div className='head-block-center text-center'>
-              <h4 className="w-title">Director profile</h4>
+              <h4 className="w-title">OUR JOURNEY WITH COMMSCOPE
+              </h4>
               <p className='w-title1'>A skilled leader who excels in guiding teams</p>
             </div>
             <div className='row pt-4'>
                 <div className='col-md-6 text-center'>
                     <Card hoverable>
-                        <h1>1.</h1>
-                        <h3>BACKGROUND AND EXPERTISE</h3>
+                        <h1>2006-07</h1>
+                        <h3>Our Journey with CommScope: 2006-07
+                        </h3>
                         <h6>
-                        Mrs. Poonam Raicar holds a Degree in B.Com and has dedicated her career to the advancement of technical services and spare parts supply. Her profound understanding of the industry dynamics, coupled with her visionary leadership, has propelled Apurva Engineering to new heights of success.
-</h6>
+                        In 2006-07, ATC Industries embarked on a transformative journey with Andrew Telecommunications, now part of CommScope. We specialized in the development and supply of thermoformed microwave antenna radomes, ranging from 4ft to 6ft diameters across various frequencies.
+
+</h6><h6>Previously imported, these radomes were successfully localized in India, enhancing the supply chain with significant cost benefits and adding substantial value to our offerings.</h6>
                     </Card>
                 </div>
                 <div className='col-md-6 text-center'>
                     <Card hoverable>
-                        <h1>2.</h1>
-                        <h3>LEADERSHIP AND MANAGEMENT</h3>
-                        <h6>Under Mrs. Raicar's Leadership, Apurva Engineering has flourished into a trusted partner for clients seeking reliable and innovative solutions. Her strategic vision and commitment to excellence have been instrumental in shaping the company's growth trajectory and solidifying its reputation as a leader in the field.
+                        <h1>Year 2008
+                        </h1>
+                        <h3>The Journey Continues: Year 2008
+                        </h3>
+                        <h6>In 2008, ATC Industries expanded its offerings with the development and supply of various plastic fasteners for radomes. Additionally, we began supplying a wide range of cable fastening products, further enhancing our commitment to delivering comprehensive solutions in the telecommunications sector.
+
 </h6>
 
                     </Card>
                 </div>
                 <div className='col-md-6 text-center'>
                     <Card hoverable>
-                        <h1>3.</h1>
-                        <h3>COLLABORATIVE APPROACH</h3>
-                        <h6>Mrs. Raicar collaborates closely with the management team, including Mr. Amar T Raicar and Mr. Samir U S Juwarkar, both seasoned Mechanical Engineers with extensive experience in the marine and industrial sectors. Together, they leverage their collective expertise to drive innovation, streamline operations, and deliver exceptional value to clients.
+                        <h1>Year 2016
+                        </h1>
+                        <h3>The Journey Continues: Year 2016
+                        </h3>
+                        <h6>In 2008, ATC Industries expanded its offerings with the development and supply of various plastic fasteners for radomes. Additionally, we began supplying a wide range of cable fastening products, further enhancing our commitment to delivering comprehensive solutions in the telecommunications sector.
+
+</h6> <h6> Our commitment to this project included the deployment of new machinery, skilled manpower, and comprehensive system enhancements to ensure seamless support and operational excellence.
 </h6>
                     </Card>
                 </div>
                 <div className='col-md-6 text-center'>
                     <Card hoverable>
-                        <h1>4.</h1>
-                        <h3>COMMITMENT TO QUALITY</h3>
-                        <h6>Our unwavering commitment to quality, integrity, and customer satisfaction serves as the cornerstone of Apurva Engineering's ethos. We ensure that the company adheres to the highest standards of professionalism and ethics in all its endeavours, fostering long-term relationships based on trust and transparency.
+                        <h1> Years 2017-18
+
+                        </h1>
+                        <h3>The Journey Continues: Year 2016
+                        </h3>
+                        <h6>During 2017-18, ATC Industries strengthened its partnership with CommScope, achieving significant milestones. This period marked the development and initiation of supplies for 2ft and 3ft polycarbonate flute board radomes.
+                        </h6><h6>This project exemplified our commitment to continuous improvement and value creation, consolidating various radome thicknesses into a single solution across all frequencies. This initiative not only delivered cost benefits but also streamlined production efficiency.
                         </h6>
+                      
+                      
                     </Card>
                 </div>
+                <div className='col-md-6 text-center'>
+                    <Card hoverable>
+                        <h1> Years 2020-21
+                        </h1>
+                        <h3>The Partnership Moves Forward: Years 2020-21
+                        </h3>
+                        <h6>In 2020-21, ATC Industries continued to advance its partnership with CommScope through active support of a localization project initiative. This collaborative effort saw Team ATC developing kit items, parts, packaging solutions, cable assemblies, corrugated tubes, and various other components for different business units within CommScope.
+
+                        </h6><h6>Simultaneously, our expansion plans for Unit 2 were already in progress, allowing us to leverage all necessary infrastructure to facilitate and enhance this initiative.</h6>
+                    </Card>
+
+                    
+                </div>
+
+
             </div>
       </div>
       </div>
