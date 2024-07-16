@@ -7,7 +7,7 @@ import { useRouter } from 'next/router';
 
 function AboutTabComponent(
     { title1, title2, title3, title4, head1, para1 ,buttoncon, head2, list1, list2, list3, list4, list5, list6,
-    head3, para3, para2, head4, head5, head6, para4, para5, head7, para6 }
+    head3, para3,para7,para8,para9, para2, head4, head5, head6, para4, para5, head7, para6 }
 ) 
 
 {
@@ -21,7 +21,7 @@ function AboutTabComponent(
                         <div className={styles.first_tab}>  
                             <div className='row'>
                                 <div className='col-md-4'>
-                                    <img src='/images/about_us.png' />
+                                    {/*<img src='/images/about_us.png' />*/}
                                 </div>
                                 <div className='col-md-8'>
                                     <h4>{head1}</h4>
@@ -48,6 +48,9 @@ function AboutTabComponent(
                             <div className='col-md-8'>
                                 <h4>{head3}</h4>
                                 <p>{para3}</p>
+                                <p>{para7}</p>
+                                <p>{para8}</p>
+                                <p>{para9}</p>
                                 {/* <p>{para2}</p> */}
                                 <h4>{head4}</h4>
                             </div>

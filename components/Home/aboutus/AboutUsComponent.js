@@ -22,7 +22,10 @@ const AboutUsComponent = () => {
           list5='Starter Replacement'
           list6='Powerful Performance'
           head3='Vision'
-          para3='At Apurva Engineering, our vision is to be recognized as a global leader in providing innovative and sustainable solutions for the marine/offshore and industrial sectors. We aspire to set new standards of excellence in technical services and spare parts supply, driven by our commitment to quality, reliability, and customer satisfaction.'
+          para3="At ATC Industries, our vision is centered on becoming our customer's first choice by providing:"
+          para7="Innovative Solutions: We strive to deliver creative and effective solutions tailored to our customer's specific needs and challenges."
+          para8="Benchmark Supplier: We aim to set the standard as a benchmark supplier in our industry, known for reliability, quality, and customer satisfaction."
+          para9="Establishing Value Addition Processes: We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers."
           para2='At Apurva Engineering, we take pride in being a leading provider of premium technical services and spare parts for the marine/offshore and industrial sectors'
           head4='+91 7841069245'
           head5='Our vision list'
