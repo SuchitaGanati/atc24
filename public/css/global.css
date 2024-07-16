@@ -16077,3 +16077,7 @@ width: 40px;
     color: white;
     border-radius: 5px;
 }
+
+.justify-center{
+   justify-content: center;
+}
