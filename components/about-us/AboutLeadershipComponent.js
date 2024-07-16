@@ -8,13 +8,22 @@ const AboutLeadershipComponent = () => {
       <div className={styles.new_C}>
       <div className="container ">
       <div className='head-block pt-6'>
-              <h4 className="w-title">Our vision</h4>
-              {/* <p className='w-title1'>A legacy of Excellence”</p> */}
+              <b className="w-title">Our vision</b>
+               <p className='w-title1'>At ATC Industries, our vision is centered on becoming our customer’s first choice by providing:
+               </p> 
             </div>
-          <h3 className={`pt-3 ${styles.fon}`}>At Apurva Engineering, our vision is to be recognized as a global leader in providing innovative and sustainable solutions for the marine/offshore and industrial sectors. We aspire to set new standards of excellence in technical services and spare parts supply, driven by our commitment to quality, reliability, and customer satisfaction.
+          <b className={`pt-3 ${styles.fon}`}>Innovative Solutions:</b>
+          <p>We strive to deliver creative and effective solutions tailored to our customer's specific needs and challenges.
+          </p>
+          <b className={`pt-3 ${styles.fon}`}>Benchmark Supplier:</b>
+          <p>We aim to set the standard as a benchmark supplier in our industry, known for reliability, quality, and customer satisfaction.
+          </p>
+          <b className={`pt-3 ${styles.fon}`}>Establishing Value Addition Processes:</b>
+          <p>We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers.
+          </p>
 
 
-          </h3>
+
           {/* <Button>Meet Our team</Button> */}
         </div>
         </div>

@@ -15,6 +15,6 @@ const AboutBreadCumbComponent = () => {
       </div>
     </>
   )
-}
+} 
 
 export default AboutBreadCumbComponent
