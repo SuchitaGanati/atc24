@@ -74,7 +74,7 @@
     padding: 20px 50px;
     padding-top: 50px;
     box-shadow: 0 4px 8px rgba(255, 254, 254, 0.1);
-    z-index: 20; /* Ensure it's above the faded background */
+    z-index: 20; 
     height: fit-content;
     /* margin-top: 100px; */
     top:200px;
