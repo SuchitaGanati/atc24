@@ -72,7 +72,7 @@ const MenuItemComponent = ({ setTabKey,ref1 }) => {
 
 
 
-					<li className={router.pathname == '' ? "active" : ""}>
+					{/* <li className={router.pathname == '' ? "active" : ""}>
 						{firstMenu.map((x, y) => (<>
 							<a onClick={() => router.push('')} >{x.menuName}<i className="fa fa-chevron-down"></i></a><ul className="sub-menu">
 								{menu[0].map((company, index) => (
@@ -82,7 +82,7 @@ const MenuItemComponent = ({ setTabKey,ref1 }) => {
 						</>
 						))}
 
-					</li>
+					</li> */}
 {/* 
 					<li className={router.pathname == '/' ? "active" : ""} onClick={() => router.push('/')} ><a>Industries</a>
 					</li> */}

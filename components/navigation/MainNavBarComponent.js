@@ -63,13 +63,13 @@ const MainNavBarComponent =()=>{
                         </div>
                         {/*<!-- nav toggle button -->*/}
                         <button onClick={()=> setBtnClick(!btnClick)} 
-                        className={btnClick?"navbar-toggler open navicon justify-content-end":"navbar-toggler collapsed navicon justify-content-end"} 
-                        type="button" 
-                        data-toggle="collapse" 
-                        data-target="#navbarNavDropdown" 
-                        aria-controls="navbarNavDropdown" 
-                        aria-expanded={btnClick?"true":"false"} 
-                        aria-label="Toggle navigation">
+                                className={btnClick?"navbar-toggler open navicon justify-content-end":"navbar-toggler collapsed navicon justify-content-end"} 
+                                type="button" 
+                                data-toggle="collapse" 
+                                data-target="#navbarNavDropdown" 
+                                aria-controls="navbarNavDropdown" 
+                                aria-expanded={btnClick?"true":"false"} 
+                                aria-label="Toggle navigation">
                             <span></span>
                             <span></span>
                             <span></span>
