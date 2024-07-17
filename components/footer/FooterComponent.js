@@ -112,7 +112,7 @@ const FooterComponent = ({ setTabKey }) => {
                                   </div>
                                     </div>
 
-                        <div className="col-md-3">
+                        {/* <div className="col-md-3">
                                 <div className="widget widget_services border-0 ">
                                 {firstMenu.map((x, y) => (
                                     <>
@@ -127,7 +127,7 @@ const FooterComponent = ({ setTabKey }) => {
 ))}
 
                                 </div>
-                            </div>
+                            </div> */}
                                 {/* <div className="widget widget_services border-0">
                           
                                   <img className="footer-logo" src='/images/footer/ihmFooterLogo.png'  alt=""/> */}

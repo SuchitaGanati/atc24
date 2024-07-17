@@ -39,7 +39,7 @@
     }
     .logo-header, .is-fixed.header-curve .logo-header, .is-fixed .logo-header, .is-fixed.header-curve .logo-header {
        
-        top: 38px;
+        /* top: 38px; */
     }
     .logo-header img, .logo-footer img {
         max-width: 160px;
@@ -267,7 +267,7 @@
         padding-left: 0px;
     }
     .logo-header, .is-fixed.header-curve .logo-header, .is-fixed .logo-header, .is-fixed.header-curve .logo-header {
-        top: -6px;
+        /* top: 10px; */
   }
   .logo_middle  {
     margin-bottom: 0px;

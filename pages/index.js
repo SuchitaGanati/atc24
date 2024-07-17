@@ -13,7 +13,7 @@ const index = () => {
     <>
       <MainSliderComponent/>
 
-      <CompaniesComponent />
+      {/* <CompaniesComponent /> */}
       {/* <TrialComponent /> */}
       {/* <CompaniesResponsiveComponent /> */}
       {/* <ProductComponent/> */}
@@ -21,10 +21,10 @@ const index = () => {
       {/* <StandForComponent/> */}
       {/* <NetworkComponent /> */}
       {/* <QualitySectionComponent/> */}
-      {/*<ClientsComponent/>*/}
-      <AboutNetworkComponent />
+      {/* <AboutNetworkComponent /> */}
 
       <ReviewComponent />
+      <ClientsComponent/>
       <LocationComponent />
       {/* <ClientTestimonialComponent/> */}
     </>

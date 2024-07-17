@@ -114,7 +114,7 @@ We highly recommend Apurva Engineering to anyone seeking reliable and innovative
                  <h6>Aridam Kabiraj - <span className={styles.color_div}>PNP port mumbai.</span></h6></h5></SwiperSlide>
            </Swiper>
         <div className={styles.swip} >
-          <ClientListComponent/>
+          {/* <ClientListComponent/> */}
            
                  </div>
             </Card>
