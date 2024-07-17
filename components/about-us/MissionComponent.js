@@ -14,7 +14,7 @@ const MissionComponent = () => {
 
           </h3>
 
-          <h2> Quality First: Our Commitment to Customer Satisfaction
+         {/* <h2> Quality First: Our Commitment to Customer Satisfaction
 
           </h2>
           <p>At ATC Industries, our policy is "Customer First". We are dedicated to providing our customers with high-quality products and services, aiming to be their preferred choice across our product profile. We strive to deliver innovative solutions tailored to meet their specific requirements, ensuring satisfaction and trust in every interaction.

@@ -8,10 +8,13 @@ const AboutLeadershipComponent = () => {
       <div className={styles.new_C}>
       <div className="container ">
       <div className='head-block pt-6'>
-              <b className="w-title">Our vision</b>
-               <p className='w-title1'>At ATC Industries, our vision is centered on becoming our customer’s first choice by providing:
-               </p> 
-            </div>
+              <b className="w-title">Our vision</b> </div>
+              
+              
+              <p /*className="w-title1"*/className={`pt-3 ${styles.fon}`}>At ATC Industries, our vision is centered on becoming our customer’s first choice by providing: </p> 
+           
+
+
           <b className={`pt-3 ${styles.fon}`}>Innovative Solutions:</b>
           <p>We strive to deliver creative and effective solutions tailored to our customer's specific needs and challenges.
           </p>
@@ -21,6 +24,7 @@ const AboutLeadershipComponent = () => {
           <b className={`pt-3 ${styles.fon}`}>Establishing Value Addition Processes:</b>
           <p>We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers.
           </p>
+          
 
 
 
