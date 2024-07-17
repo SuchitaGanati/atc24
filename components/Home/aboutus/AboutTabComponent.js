@@ -23,7 +23,7 @@ function AboutTabComponent(
                                 {/*<div className='col-md-4'>
                                     <img src='/images/about_us.png' />
                                 </div>*/}
-                                <div className='col-md-8'>
+                                <div className=''>
                                     <h4>{head1}</h4>
                                     <p>{para1}</p>
                                     <Button onClick={() => router.push('/contact-us')} size='middle' icon={<i class="las la-comment"></i>} className='btn_primary2'>Request a Quote</Button>
@@ -45,7 +45,7 @@ function AboutTabComponent(
                     <Card>
                     <div className={styles.first_tab}>
                         <div className='row'>
-                            <div className='col-md-8'>
+                            <div className='col-md-8 vision-box'>
                                 <h4>{head3}</h4>
                                 <p>{para3}</p>
                                 <p dangerouslySetInnerHTML={{__html:para7}}></p>
@@ -105,16 +105,17 @@ function AboutTabComponent(
                     >
                         <div className={styles.first_tab}>
                             <div className='row'>
-                                <div className='col-md-8'>
+                                <div className=''>
                                     <h4>{head6}</h4>
                                     <p>{para4}</p>
                                   { /* <p>{para3}</p>*/}
+                                  <Button onClick={() => router.push('/contact-us')} size='middle' icon={<i class="las la-comment"></i>} className='btn_primary2'>Request a Quote</Button>
                                 </div>
-                                <div className='col-md-4'>
+                                {/* <div className='col-md-4'>
                                 <p>{para5}</p>
-                                {/* <p>{para2}</p> */}
-                                <Button onClick={() => router.push('/contact-us')} size='middle' icon={<i class="las la-comment"></i>} className='btn_primary2'>Request a Quote</Button>
-                                </div>
+                                <p>{para2}</p>
+                                
+                                </div> */}
                                     {/* <div className={`col-md-4 ${styles.icon_cl} icon_cl`}>
                                     <h4>{head7}</h4>
                                     <li><CheckOutlined /> {list1}</li>

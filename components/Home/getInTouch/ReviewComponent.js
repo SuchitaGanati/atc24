@@ -101,20 +101,25 @@ function ReviewComponent() {
         pagination={{
           clickable: true,
         }}>
-                 <SwiperSlide><h5> Working with Apurva Engineering has been an absolute pleasure. Their team, led by Mr. Samir Juwarkar and Amar Raikar, exhibits unparalleled professionalism 
-                  and expertise in the field of engine  repairs. As a client, we have always received prompt and efficient solutions to our technical challenges, thanks to their knowledgeable staff and state-of-the-art facilities. Their commitment to quality and customer satisfaction is truly commendable. 
-We highly recommend Apurva Engineering to anyone seeking reliable and innovative solutions for their marine and industrial needs.
-
-                 <h6>Sidith Raiturkar - <span className={styles.color_div}>Director shiptek marine solutions. Goa</span></h6></h5>
+                 <SwiperSlide>
+                  <h5>
+                  <h2> Filter Air Cleaner for Front Loading Clothes Dryer</h2>
+                     The filter air cleaner for front-loading clothes dryers is a game-changer for maintaining indoor air quality. I was tired of dust and lint circulating in my laundry room, so I installed this filter. It effectively traps lint and particles, preventing them from entering the dryer vent and circulating back into the air. The installation was simple—just snap it into place inside the dryer door. Now, my laundry area stays cleaner, and the dryer operates more efficiently. This filter air cleaner is a small investment with significant benefits for anyone with a front-loading dryer.
+                 <h6>Emily R.,<span className={styles.color_div}> Procurement Specialist</span></h6></h5>
                  </SwiperSlide>
-                 <SwiperSlide><h5> 
-                 Apurva Engineering, led by Mrs. Poonam Raicar, delivers exceptional technical solutions with professionalism and expertise. Their commitment to quality and customer satisfaction is unmatched. Highly recommended for marine systems.
-                    <h6>Atul Jadhav - <span className={styles.color_div}>chairman Newera shipping pvt ltd Vasco da gama</span></h6></h5></SwiperSlide>
-                 <SwiperSlide><h5> Apurva Engineering, under Mr.  Raicar's leadership, provides top-notch technical solutions and unparalleled customer service. Highly recommended for Hydraulics Systems 
-                 <h6>Aridam Kabiraj - <span className={styles.color_div}>PNP port mumbai.</span></h6></h5></SwiperSlide>
+                 <SwiperSlide>
+                  <h5>
+                  <h2> Precision Engineering Plastic Components for Dryers</h2>
+                  These precision-engineered plastic components for dryers exceeded my expectations. I needed to replace some worn parts in my dryer, and these components fit perfectly. The plastic is sturdy and well-crafted, ensuring durability and smooth operation. I appreciate the attention to detail in their design, which made assembly straightforward. These components have restored my dryer to like-new condition, making them an excellent choice for anyone needing reliable replacement parts.
+                    <h6>John D.,<span className={styles.color_div}> Operations Director</span></h6></h5></SwiperSlide>
+                 <SwiperSlide>
+                  <h5> 
+                  <h2>Vent Kit for Clothes Dryers</h2>
+                  The vent kit for clothes dryers is a must-have accessory for anyone looking to improve ventilation efficiency. I installed this kit in minutes—it fit perfectly with my dryer and the exterior wall vent. The components are well-made and durable, ensuring a secure connection that prevents lint buildup and enhances dryer performance. Now, I have peace of mind knowing that my dryer operates safely with improved airflow. This vent kit is definitely worth the investment for its quality and ease of installation.
+                 <h6>Sarah L.,<span className={styles.color_div}> Project Engineer</span></h6></h5></SwiperSlide>
            </Swiper>
         <div className={styles.swip} >
-          {/* <ClientListComponent/> */}
+          <ClientListComponent/>
            
                  </div>
             </Card>

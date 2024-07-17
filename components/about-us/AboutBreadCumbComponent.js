@@ -7,7 +7,7 @@ const AboutBreadCumbComponent = () => {
           <div className="kam-bnr-inr-entry p-relative">
             <div className="some-facts "></div>
             <div className="text-uppercase sf-content">
-              <p className='arrow-animation'>About Apurva Engineering Works</p>
+              <p className='arrow-animation'>About ATC Industries</p>
               {/* <h3>A legacy of Excellence</h3> */}
             </div>
           </div>

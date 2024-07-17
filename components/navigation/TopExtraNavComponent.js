@@ -63,7 +63,7 @@ Mrs. Raicar brings invaluable leadership and expertise to her role</p>
                                     <i className="fa fa-map-marker" aria-hidden="true"></i>
                                     </div>
 
-                                    <h6>Raia Salcete, Goa</h6>
+                                    <h6>VERNA INDUSTRIAL ESTATE VERNA- GOA</h6>
                                 </a>
                                
                                 
@@ -75,33 +75,33 @@ Mrs. Raicar brings invaluable leadership and expertise to her role</p>
                                 <ul className='nav navbar-nav'>
                                     <li><a >Client List <i class="fa fa-chevron-down"></i></a>
                                     <ul className="sub-menu">
-                                    <li><a>VEDANTA LTD </a></li>
-                          <li><a>S.A. SHIPPING </a></li>
-                          <li><a>NEW ERA SHIPPING</a></li>
-                          <li><a>NSS SHIPPING PVT LTD  </a></li>
-                          <li><a>OCEAN SPARKLE LTD  </a></li>
-                          <li><a>UNITED SHIPPERS</a></li>
-                          <li><a>SHAHI SHIPPING</a></li>
-                          <li><a>DEMPO SHIPBUILDING LTD </a></li>
-                          <li><a>MANDOVI DRY DOCKS</a></li>
-                          <li><a>LAVGAN SHIPYARD </a></li>
-                          <li><a>S. A. OXY NITRO(VERNA)</a></li>
-                                    <li><a>KUNDIL ALLOY(KUNDAIM) </a></li>
-                          <li><a>DILIP BUILDCON</a></li>
-                          <li><a>GOA SHIPYARD LTD  </a></li>
-                          <li><a>THE SHIPPING CORPORATION OF INDIA </a></li>
-                          <li><a>VIJAY MARINE SERVICES </a></li>
-                          <li><a>BAPU SHIPPING PVT.LTD </a></li>
-                          <li><a>PNP MARITIME SERVICES PVT.LTD</a></li>
-                          <li><a>ARCADIA SHIPPING & TRADING CO. </a></li>
-                          <li><a>AK SHIPPING </a></li>
-                          <li><a>SHREEJI SHIPPING</a></li>
+                                    <li><a>MICR Electronics Ltd( ONIDA )</a></li>
+                                    <li><a>Ion Exchange India Ltd</a></li>
+                                    <li><a>WHIRLPOOL of India Ltd</a></li>
+                                    <li><a>IFB Industries Ltd Washing Machines & AC </a></li>
+                                    <li><a>Commscope India Pvt. Ltd </a></li>
+                                    <li><a>Hyundai Construction Equipment Pvt. Ltd</a></li>
+                                    {/* <li><a>SHAHI SHIPPING</a></li>
+                                    <li><a>DEMPO SHIPBUILDING LTD </a></li>
+                                    <li><a>MANDOVI DRY DOCKS</a></li>
+                                    <li><a>LAVGAN SHIPYARD </a></li>
+                                    <li><a>S. A. OXY NITRO(VERNA)</a></li>
+                                                <li><a>KUNDIL ALLOY(KUNDAIM) </a></li>
+                                    <li><a>DILIP BUILDCON</a></li>
+                                    <li><a>GOA SHIPYARD LTD  </a></li>
+                                    <li><a>THE SHIPPING CORPORATION OF INDIA </a></li>
+                                    <li><a>VIJAY MARINE SERVICES </a></li>
+                                    <li><a>BAPU SHIPPING PVT.LTD </a></li>
+                                    <li><a>PNP MARITIME SERVICES PVT.LTD</a></li>
+                                    <li><a>ARCADIA SHIPPING & TRADING CO. </a></li>
+                                    <li><a>AK SHIPPING </a></li>
+                                    <li><a>SHREEJI SHIPPING</a></li> */}
                                     </ul>
                                     </li>
                                     <li>
-                                    <Popover className='dirPop' content={dirContent} title="Mrs. Poonam Raicar">
+                                    {/* <Popover className='dirPop' content={dirContent} title="Mrs. Poonam Raicar">
                                         <a >Director Profile</a>
-                                    </Popover>
+                                    </Popover> */}
                                         
                                     </li>
                                     

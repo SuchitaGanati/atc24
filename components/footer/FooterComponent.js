@@ -112,6 +112,21 @@ const FooterComponent = ({ setTabKey }) => {
                                   </div>
                                     </div>
 
+                                    
+                            <div className="col-md-3">
+                                <div className="widget widget_services border-0 ">
+                                    <h5 className="w-title text-white">Policy</h5>
+                                    
+                                    <ul>
+                                      <li><a onClick={() => router.push('/customerPolicy')}>Customer Policy</a></li>
+                                      {/* <li><a onClick={() => router.push('/about-us')}>Quality Infrastructure </a></li>
+                                      <li><a onClick={() => router.push('/about-us')}>Commitment to Excellence</a></li>
+                                      <li><a onClick={() => router.push('/about-us')}>Client Centric Approach</a></li> */}
+                                      
+                                  </ul>
+                                  </div>
+                                    </div>
+
                         {/* <div className="col-md-3">
                                 <div className="widget widget_services border-0 ">
                                 {firstMenu.map((x, y) => (

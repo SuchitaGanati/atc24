@@ -5,9 +5,8 @@ const AboutIhmComponent = () => {
   return (
     <div className={`bg-light-white ${styles.abt_cl}  `} >
       <div className="container ">
-      <div className='head-block '>
+      {/* <div className='head-block '>
               <h4 className="w-title">Welcome to Apurva Engineering</h4>
-              {/* <p className='w-title1'>A legacy of Excellence”</p> */}
             </div>
         <div className={`row pt-3`}>
           <div className='col-md-6 '>
@@ -18,7 +17,7 @@ const AboutIhmComponent = () => {
 </p>
               <p>Apurva Engineering registered as MSME dated 04th October 2017 and moving on fast-track at its milestones.</p>
               </div>
-        </div>
+        </div> */}
         <div className='head-block '>
               <h4 className="w-title">Welcome to ATC Industries, a Proud Member of THE SHAH GROUP OF COMPANIES
               </h4>
