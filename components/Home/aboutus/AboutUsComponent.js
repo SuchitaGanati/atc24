@@ -22,14 +22,17 @@ const AboutUsComponent = () => {
           list5='Starter Replacement'
           list6='Powerful Performance'
           head3='Vision'
-          para3='At Apurva Engineering, our vision is to be recognized as a global leader in providing innovative and sustainable solutions for the marine/offshore and industrial sectors. We aspire to set new standards of excellence in technical services and spare parts supply, driven by our commitment to quality, reliability, and customer satisfaction.'
+          para3="At ATC Industries, our vision is centered on becoming our customer's first choice by providing:"
+          para7="<b style='font-weight:bold'>Innovative Solutions:</b> We strive to deliver creative and effective solutions tailored to our customer's specific needs and challenges."
+          para8="<b style='font-weight:bold'>Benchmark Supplier:</b> We aim to set the standard as a benchmark supplier in our industry, known for reliability, quality, and customer satisfaction."
+          para9="<b style='font-weight:bold'>Establishing Value Addition Processes:</b> We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers."
           para2='At Apurva Engineering, we take pride in being a leading provider of premium technical services and spare parts for the marine/offshore and industrial sectors'
           head4='+91 7841069245'
           head5='Our vision list'
-          head6='Since 2017'
-          para4='Based in the vibrant coastal region of Goa, India, we have established ourselves as a trusted partner renowned for our reliability, expertise, and commitment to excellence.'
-          para5='Apurva Engineering registered as MSME dated 04th October 2017 and moving on fast-track at its milestones.'
-          head7='Our Achievements'
+          head6='Our Journey with CommScope: 2006-07'
+          para4='In 2006-07, ATC Industries embarked on a transformative journey with Andrew Telecommunications, now part of CommScope. We specialized in the development and supply of thermoformed microwave antenna radomes, ranging from 4ft to 6ft diameters across various frequencies.'
+          para5='Previously imported, these radomes were successfully localized in India, enhancing the supply chain with significant cost benefits and adding substantial value to our offerings.'
+          head7="Missions"
           para6='Our mission is to empower our clients with superior technical expertise and unparalleled service, enabling them to enhance the efficiency, safety, and performance of their operations. We are dedicated to delivering innovative solutions tailored to meet the unique needs of each client, while upholding the highest standards of professionalism, integrity, and environmental responsibility. Through continuous improvement and investment in our people, processes, and technology, we strive to exceed expectations and create long-term value for our stakeholders.'
           />
            </div>

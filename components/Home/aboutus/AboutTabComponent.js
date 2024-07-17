@@ -7,7 +7,7 @@ import { useRouter } from 'next/router';
 
 function AboutTabComponent(
     { title1, title2, title3, title4, head1, para1 ,buttoncon, head2, list1, list2, list3, list4, list5, list6,
-    head3, para3, para2, head4, head5, head6, para4, para5, head7, para6 }
+    head3, para3,para7,para8,para9, para2, head4, head5, head6, para4, para5, head7, para6 }
 ) 
 
 {
@@ -20,9 +20,9 @@ function AboutTabComponent(
                     >
                         <div className={styles.first_tab}>  
                             <div className='row'>
-                                <div className='col-md-4'>
+                                {/*<div className='col-md-4'>
                                     <img src='/images/about_us.png' />
-                                </div>
+                                </div>*/}
                                 <div className='col-md-8'>
                                     <h4>{head1}</h4>
                                     <p>{para1}</p>
@@ -48,6 +48,9 @@ function AboutTabComponent(
                             <div className='col-md-8'>
                                 <h4>{head3}</h4>
                                 <p>{para3}</p>
+                                <p dangerouslySetInnerHTML={{__html:para7}}></p>
+                                <p  dangerouslySetInnerHTML={{__html:para8}}></p>
+                                <p dangerouslySetInnerHTML={{__html:para9}}></p>
                                 {/* <p>{para2}</p> */}
                                 <h4>{head4}</h4>
                             </div>
@@ -77,7 +80,7 @@ function AboutTabComponent(
                         <div className={styles.first_tab}>
                             <div className='row'>
                                 <div className='col-md-8'>
-                                    <h4>{head1}</h4>
+                                    <h4>{head7}</h4>
                                     <p>{para6}</p>
                                     <Button onClick={() => router.push('/contact-us')} size='middle' icon={<i class="las la-comment"></i>} className='btn_primary2'>Request a Quote</Button>
                                 </div>
@@ -105,7 +108,7 @@ function AboutTabComponent(
                                 <div className='col-md-8'>
                                     <h4>{head6}</h4>
                                     <p>{para4}</p>
-                                    <p>{para3}</p>
+                                  { /* <p>{para3}</p>*/}
                                 </div>
                                 <div className='col-md-4'>
                                 <p>{para5}</p>
