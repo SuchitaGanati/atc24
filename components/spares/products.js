@@ -98,19 +98,19 @@ export const products = {
         },
         {
             title:'THERMOFORMED EPS PALLETS:',
-            thumImg:'/images/products/telecomm3.jpg',
+            thumImg:'/images/products/telecomm4.jpg',
             desc:'<h1>Thermoformed EPS Pallets</h1>    <ul>        <li><strong>Product Description:</strong> Thermoformed EPS pallets are designed using HIPS sheet material, providing a sturdy and lightweight solution for material handling and logistics.</li>        <li><strong>Material Composition:</strong> EPS (Expanded Polystyrene) offers excellent cushioning properties, while HIPS sheet enhances strength and durability.</li>        <li><strong>Features:</strong>             These pallets are lightweight, resistant to moisture, and capable of withstanding heavy loads, making them suitable for various industrial applications.       </li>        <li><strong>Benefits:</strong>: They offer cost-effectiveness, ease of handling, and recyclability, contributing to sustainable packaging solutions.       </li>        <li><strong>Applications:</strong> Ideal for use in warehouses, distribution centers, and transportation industries where lightweight, durable pallets are required for efficient logistics and storage.</li>    </ul>',
             descImg:[
-                '/images/products/telecomm3.jpg',
-                '/images/products/telecomm4.jpg'
+                '/images/products/telecomm4.jpg',
+                '/images/products/telecomm5.jpg'
             ]
         },
         {
             title:'RADOMES FOR TELECOM SECTOR',
-          thumImg:'/images/products/telecomm5.jpg',
+          thumImg:'/images/products/telecomm6.jpg',
             desc:'<h1>Radomes for Telecom Sector</h1>     <ul>       <li><strong>Purpose:</strong> Radomes are essential protective enclosures used to shield sensitive telecom equipment, such as antennas and transmitters, from environmental factors.</li>        <li><strong>Function: </strong>They safeguard equipment from rain, wind, snow, and UV radiation without impeding signal transmission.</li>        <li><strong>Material: </strong> Typically made from durable materials like fiberglass or composite materials that are weather-resistant and transparent to radio waves</li>        <li><strong>Benefits: </strong> Radomes ensure reliable operation of telecom infrastructure by maintaining signal integrity and minimizing maintenance downtime.</li>        <li><strong>Applications: </strong> Widely deployed in both terrestrial and satellite communication systems, ensuring uninterrupted communication services in diverse environmental conditions.</li>    </ul>',
             descImg:[
-                '/images/products/telecomm5.jpg',
+                '/images/products/telecomm6.jpg',
                 ''
             ]
         },
