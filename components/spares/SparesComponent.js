@@ -19,6 +19,7 @@ function SparesComponent() {
                 <Card cover={<img alt="example" src={v.thumImg} />}>
                                                     <Meta title={v.title}  />
                 </Card>
+                
                 </div>
             )}
                 </div>
