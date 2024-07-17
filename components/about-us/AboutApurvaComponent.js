@@ -39,7 +39,7 @@ function AboutApurvaComponent() {
                                             </p></article>
                                             </section></li>
                                         <li className={`lazy bu-3 ${id == 'bu-3' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-3')}>
-                                            <img src="/images/innovation/excellence.jpg" alt="" />
+                                            <img src="/images/qaulity3.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Coating Thickness Equipment: <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
                                             </h3>
@@ -51,7 +51,7 @@ function AboutApurvaComponent() {
 </p></article>
                                             </section></li>
                                         <li className={`lazy bu-4 ${id == 'bu-4' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-4')}>
-                                            <img src="/images/innovation/clients.jpg" alt="" />
+                                            <img src="/images/qaulity4.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Tensile Testing Machine:<i className="fa fa-long-arrow-right" aria-hidden="true"
                                             ></i></h3><section><article>

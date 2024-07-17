@@ -3,6 +3,7 @@
     width: 100%;
     color: white;
     position: relative;
+  
 }
 .card {
     width: 300px;
@@ -12,6 +13,7 @@
     background: #fff;
     transition: transform 0.2s ease;
     position: relative;
+    
 }
 
 .imageContainer {
@@ -21,6 +23,7 @@
     overflow: hidden;
     text-align: center;
     cursor: pointer;
+    
 }
 
 .image {
@@ -46,6 +49,7 @@
     text-align: center;
     transition: filter 0.3s ease;
     height: 50px;
+    
 }
 
 .infoTitle{
@@ -63,6 +67,7 @@
     background-color: rgb(250, 136, 0); 
     border-bottom-right-radius: 100%;
     border-top-left-radius: 100%;
+    
 }
 .deity_info_box {
     display: flex;
@@ -70,7 +75,7 @@
     align-items: center; 
     gap: 5;
     position: relative;
-    background-color: #000000c2;
+    background-color: #fcf7f7c2;
     padding: 20px 50px;
     padding-top: 50px;
     box-shadow: 0 4px 8px rgba(255, 254, 254, 0.1);
@@ -78,6 +83,7 @@
     height: fit-content;
     /* margin-top: 100px; */
     top:200px;
+   
 }
 
 .overlay {
@@ -93,6 +99,7 @@
     /* align-items: center;  */
     z-index: 10;
     overflow-y: auto;
+   
 }
 
 .hidden {

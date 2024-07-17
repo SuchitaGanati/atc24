@@ -16,8 +16,8 @@ function Popup({ selected, handleClose }) {
                         }
                         {/* <img src={deityInfo.infoImg.sourceUrl} height={300} alt={selected.title} /> */}
                     </div>
-                        <h1 style={{color:"white"}} className={styles.infoTitle}>{selected.title}</h1>
-                    <div style={{ textAlign: "justify", color:"white", fontSize:"18px"}} dangerouslySetInnerHTML={{ __html: selected.desc }}></div>
+                        <h1 style={{color:"black"}} className={styles.infoTitle}>{selected.title}</h1>
+                    <div style={{ textAlign: "justify", color:"black", fontSize:"18px"}} dangerouslySetInnerHTML={{ __html: selected.desc }}></div>
                 </div>
             }
         </div>
