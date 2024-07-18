@@ -22,7 +22,7 @@ function AboutApurvaComponent() {
                                 <div className="acco-container" ref={lazyRoot}>
                                     <ul className="accordion-group">
                                         <li className={`lazy bu-1 ${id == 'bu-1' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-1')}>
-                                            <img src="/images/quality/qaulity1.jpg" alt="" />
+                                            <img src="/images/qaulity/qaulity.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Quality Assurance<i className="fa fa-long-arrow-right" aria-hidden="true"></i></h3>
                                             <section><article>
@@ -35,7 +35,7 @@ function AboutApurvaComponent() {
 </p></ul></article>
                                             </section></li>
                                         <li className={`lazy bu-2 ${id == 'bu-2' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-2')}>
-                                            <img src="/images/quality/qaulity2.jpg" alt="" /><div className="accordion-overlay"></div>
+                                            <img src="/images/qaulity/qaulity2.jpg" alt="" /><div className="accordion-overlay"></div>
                                             <h3>Deflection Testing And Tensile Testing<i className="fa fa-long-arrow-right" aria-hidden="true"></i></h3><section>
                                                 <article><h4>Deflection Testing And Tensile Testing</h4>
                                                 <p><strong>Purpose:</strong> These tests evaluate the strength and flexibility of materials used in our products.</p>
@@ -44,7 +44,7 @@ function AboutApurvaComponent() {
                                             </p></article>
                                             </section></li>
                                         <li className={`lazy bu-3 ${id == 'bu-3' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-3')}>
-                                            <img src="/images/quality/qaulity3.jpg" alt="" />
+                                            <img src="/images/qaulity/qaulity3.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Coating Thickness Equipment: <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
                                             </h3>
@@ -56,7 +56,7 @@ function AboutApurvaComponent() {
 </p></article>
                                             </section></li>
                                         <li className={`lazy bu-4 ${id == 'bu-4' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-4')}>
-                                            <img src="/images/quality/qaulity4.jpg" alt="" />
+                                            <img src="/images/qaulity/qaulity4.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Tensile Testing Machine:<i className="fa fa-long-arrow-right" aria-hidden="true"
                                             ></i></h3><section><article>
