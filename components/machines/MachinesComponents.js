@@ -28,12 +28,12 @@ function MachinesComponent() {
 
   const handleDeityClick = (type, index) => {
     setSelected({type:type,index:index});
-    // document.body.style.overflow = 'hidden'; 
+    document.body.style.overflow = 'hidden'; 
   };
 
   const handleClose = () => {
     setSelected(null);
-      // document.body.style.overflow = 'auto'; 
+      document.body.style.overflow = 'auto'; 
   };
 
   return (

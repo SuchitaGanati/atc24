@@ -2711,7 +2711,7 @@ background-color: #cf2030;
     font-weight: 100;
     color: #596162;
 }
-.head-block-center:before{
+/* .head-block-center:before{
     content: "";
     position: relative;
     display: inline-block;
@@ -2721,7 +2721,7 @@ background-color: #cf2030;
     background: #1f445b;
     left: -50px;
     z-index: 1;
-}
+} */
 .head-block-center:after{
     content: "";
     position: relative;

@@ -13,7 +13,7 @@ const DrawerComponent = ({open, onHide,setOpen}) => {
          
           </a>
       </div>
-       <p className='pt-4'>At Apurva Engineering, we take pride in being a leading provider of premium technical services and spare parts for the marine/offshore and industrial sectors. Based in the vibrant coastal region of Goa, India, we have established ourselves as a trusted partner renowned for our reliability, expertise, and commitment to excellence. Apurva Engineering registered as MSME dated 04th October 2017 and moving on fast-track at its milestones.
+       <p className='pt-4'>ATC Industries, a member of the Shah Group of Companies, specializes in manufacturing high-quality engineering polymer components for OEMs in the home appliances, telecom equipment, and automobile sectors. Since 1996, we have provided precision-engineered solutions through injection molding, extrusion, blow molding, and thermoforming processes. Discover our commitment to quality and customer satisfaction with innovative solutions tailored to your needs.
 
  </p>
         <Button style={{backgroundColor:'transparent'}} className='bg-moving' size="large" >REQEST A QUOTE</Button>

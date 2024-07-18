@@ -11,7 +11,7 @@ import styles from './abt.module.css'
               </h4>
               </div>
               <div className={styles.image}>
-             <img src='/images/about-us/certificate.png'></img>
+             <img src='/images/about-us/certificate.png' className={styles.imag} />
              </div>
             </div>
     </div>
