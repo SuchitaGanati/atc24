@@ -1,14 +1,7 @@
 const API_URL = process.env.API_MAIL_PATH
 export default async function handler(req, res) {
     const {data} = req.body;
-    //console.log('ReqData',data)
-    //console.log('taxData1',parseFloat(item.AMT).toFixed(2))
-    /*const arr=[]
-    taxData.forEach(el : {
-      arr.push(el.ddid)
-    });
-    const tData=arr.join(',')*/
-    //const rid=uniqid()
+    // console.log(`${API_URL}/send-mail.php`, data)
     try {
       const resu = await fetch(`${API_URL}/send-mail.php`, {
         method: "POST",
@@ -20,11 +13,13 @@ export default async function handler(req, res) {
             userName: data.userName,
             email: data.email,
             number: data.number,
-            msg: data.msg
+            msg: data.msg,
+            from: data.from,
+            to: data.to
         })
       })
       const resData = await resu.json()
-      //console.log('response:',resData)
+      // console.log('response:',resData, data)
       return res.json(resData)
       
      
