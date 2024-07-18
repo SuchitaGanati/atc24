@@ -32,8 +32,8 @@ function AboutUsResponsiveComponent() {
 							<img src='/images/about_us.png' />
 						</div>
 						<div className='col-md-8'>
-							<h4>We provide Engineering services</h4>
-							<p>Apurva Engineering offers comprehensive solutions for marine and industrial engine repairs, marine steering systems, hydraulic systems, marine transmissions, windlass servicing, valves, pumps, pipeline fabrication, and manufacturing of equipment spares including hydraulic jacks, power packs, cylinders, control valves, and more. Trusted brands like ZF, Kirloskar, FADA, and Advance. Contact us for reliable and efficient services.</p>
+							<h4>Welcome to ATC Industries</h4>
+							<p>ATC Industries, a dynamic partnership established in 1996 by the esteemed late Mr. A. T. Shah, has steadily grown to provide unparalleled service to our customers. With a strategic multi-location presence, we are dedicated to delivering exceptional solutions that meet diverse needs across various sectors.</p>
 							<Button onClick={() => router.push('/contact-us')}>Request a Quote</Button>
 						</div>
 						{/* <div className={`col-md-4 ${styles.icon_cl} icon_cl`}>
@@ -51,13 +51,18 @@ function AboutUsResponsiveComponent() {
         },
         {
             key: '2',
-            label: <span><UserOutlined /><span className='new-s'>Our vision</span></span>,
+            label: <span><UserOutlined /><span className='new-s'>Vision</span></span>,
             children:<Card>
 			<div className={styles.first_tab}>
 				<div className='row'>
 					<div className='col-md-8'>
 						{/* <h4>At Apurva Engineering, our vision is to be recognized as a global leader in providing innovative and sustainable solutions for the marine/offshore and industrial sectors. We aspire to set new standards of excellence in technical services and spare parts supply, driven by our commitment to quality, reliability, and customer satisfaction.</h4> */}
-						<p>At Apurva Engineering, our vision is to be recognized as a global leader in providing innovative and sustainable solutions for the marine/offshore and industrial sectors. We aspire to set new standards of excellence in technical services and spare parts supply, driven by our commitment to quality, reliability, and customer satisfaction.</p>
+						<p>At ATC Industries, our vision is centered on becoming our customer's first choice by providing:</p>
+						<p>
+						<strong> Innovative Solutions:</strong> We strive to deliver creative and effective solutions tailored to our customer's specific needs and challenges.</p>
+						<p><strong>Benchmark Supplier:</strong> We aim to set the standard as a benchmark supplier in our industry, known for reliability, quality, and customer satisfaction.</p>
+						<p><strong>Establishing Value Addition Processes:</strong> We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers.</p>
+						+91 7841069245
 						{/* <p>Franklin’s extraordinary success in life and politics can be attributed to his perseverance to overcome his personal liabilities.</p> */}
 						<h4>+91 7841069245</h4>
 					</div>
@@ -85,7 +90,7 @@ function AboutUsResponsiveComponent() {
 				<div className={styles.first_tab}>
 					<div className='row'>
 						<div className='col-md-8'>
-							<h4>We provide engineering services</h4>
+							<h4>Missions</h4>
 							<p>Our mission is to empower our clients with superior technical expertise and unparalleled service, enabling them to enhance the efficiency, safety, and performance of their operations. We are dedicated to delivering innovative solutions tailored to meet the unique needs of each client, while upholding the highest standards of professionalism, integrity, and environmental responsibility. Through continuous improvement and investment in our people, processes, and technology, we strive to exceed expectations and create long-term value for our stakeholders.</p>
 							<Button onClick={() => router.push('/contact-us')}>Request a Quote</Button>
 						</div>
@@ -113,12 +118,12 @@ function AboutUsResponsiveComponent() {
 				<div className={styles.first_tab}>
 					<div className='row'>
 						<div className='col-md-8'>
-							<h4>Since 2017</h4>
-							<p>At Apurva Engineering, we take pride in being a leading provider of premium technical services and spare parts for the marine/offshore and industrial sectors. </p>
-							<p>Based in the vibrant coastal region of Goa, India, we have established ourselves as a trusted partner renowned for our reliability, expertise, and commitment to excellence. </p>
+							<h4>Our Journey with CommScope: 2006-07</h4>
+							<p>In 2006-07, ATC Industries embarked on a transformative journey with Andrew Telecommunications, now part of CommScope. We specialized in the development and supply of thermoformed microwave antenna radomes, ranging from 4ft to 6ft diameters across various frequencies. </p>
+							<p>Previously imported, these radomes were successfully localized in India, enhancing the supply chain with significant cost benefits and adding substantial value to our offerings. </p>
 						</div>
 						<div className='col-md-4'>
-						<p>Apurva Engineering registered as MSME dated 04th October 2017 and moving on fast-track at its milestones.</p>
+						{/*<p>Apurva Engineering registered as MSME dated 04th October 2017 and moving on fast-track at its milestones.</p>*/}
 						{/* <p>Franklin’s extraordinary success in life and politics can be attributed to his perseverance to overcome his personal liabilities.</p> */}
 						<Button onClick={() => router.push('/contact-us')}>Request a Quote</Button>
 						</div>
@@ -127,7 +132,7 @@ function AboutUsResponsiveComponent() {
 							<li><CheckOutlined />Award-winning design</li>
 							<li><CheckOutlined />Super Fast Customer support</li>
 							<li><CheckOutlined /> Email Design </li>
-							<li><CheckOutlined />Easy to Customize pages </li>
+							<li><CheckOutlined />Easy to Customize pages </li>  
 							<li><CheckOutlined />Starter Replacement </li>
 							<li><CheckOutlined />Powerful Performance </li>
 						</div> */}

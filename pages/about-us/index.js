@@ -20,10 +20,12 @@ const index = () => {
     <AboutIhmComponent/>
     <AboutApurvaComponent />
     <VisionComponent/>
+    <div style={{display:'flex'}}>
     <AboutLeadershipComponent />
-    <AboutNetworkComponent />
+    {/*<AboutNetworkComponent />*/}
     {/* <AboutGetToComponent /> */}
     <MissionComponent />
+    </div>
     {/* <ClientsComponent/> */}
     <ReviewComponent/>
     </>
