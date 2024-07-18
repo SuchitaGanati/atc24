@@ -24,7 +24,7 @@ const index = () => {
       {/* <AboutNetworkComponent /> */}
 
       <ReviewComponent />
-      <ClientsComponent/>
+      {/* <ClientsComponent/> */}
       <LocationComponent />
       {/* <ClientTestimonialComponent/> */}
     </>

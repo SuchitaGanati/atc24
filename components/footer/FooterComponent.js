@@ -48,7 +48,7 @@ const FooterComponent = ({ setTabKey }) => {
 
                             <div className="widget widget_services border-0 n-da">
 
-                                <img className="footer-logo" src='/images/logo/aplogo.png' alt="" />
+                                <img className="footer-logo" src='/images/logo/aplogo.png' alt="" style={{width:"", height:"70px"}} />
                                 {/* <p className='text-white'>IHM are exclusive dealers for L&T Valves in Telangana. The company has a series of
                                     successful innovations to its credit,
                                     including mission-critical solutions
@@ -56,7 +56,7 @@ const FooterComponent = ({ setTabKey }) => {
                                 </p> */}
                                 <ul>
                                     <a className='text-white'></a><br></br>
-                                    <a className='text-white'> Contact us today to discuss your needs and learn more about how we can help you achieve your goals and to be Apurva Engineering as your trusted technical partner.
+                                    <a className='text-white'> ATC Industries, specializes in manufacturing high-quality engineering polymer components for OEMs in the home appliances, telecom equipment, and automobile sectors.
                                     </a><br></br>
                                     <a className='text-white'>Contact us: +91 7841069245</a><br></br>
                                     <a className='text-white'>Email: <u>apurvaengineering23@gmail.com</u></a><br></br>
@@ -107,6 +107,22 @@ const FooterComponent = ({ setTabKey }) => {
                                       <li><a onClick={() => router.push('/about-us')}>Quality Infrastructure </a></li>
                                       <li><a onClick={() => router.push('/about-us')}>Commitment to Excellence</a></li>
                                       <li><a onClick={() => router.push('/about-us')}>Client Centric Approach</a></li>
+                                      
+                                  </ul>
+                                  </div>
+                                    </div>
+
+                                    
+                            <div className="col-md-3">
+                                <div className="widget widget_services border-0 ">
+                                    <h5 className="w-title text-white">Policy</h5>
+                                    
+                                    <ul>
+                                        <li><a onClick={() => router.push('/customerPolicy')}>Customer Policy</a></li>
+                                        <li><a onClick={() => router.push('/privacy')}>Privacy Policy</a></li>
+                                      {/* <li><a onClick={() => router.push('/about-us')}>Quality Infrastructure </a></li>
+                                      <li><a onClick={() => router.push('/about-us')}>Commitment to Excellence</a></li>
+                                      <li><a onClick={() => router.push('/about-us')}>Client Centric Approach</a></li> */}
                                       
                                   </ul>
                                   </div>
@@ -167,13 +183,13 @@ for defence and aerospace Industries.
                 <div className="footer-bottom bg-red-c">
                     <div className="container">
                         <div className="row">
-                            <div className="col-md-6 col-sm-6 text-left "> <span>Copyright © 2024 Apurva Engineering</span> </div>
+                            <div className="col-md-6 col-sm-6 text-left "> <span>Copyright © 2024 ATC Industries</span> </div>
                             <div className="col-md-6 col-sm-6 text-right ">
                                 <div className="widget-link ">
                                     <ul>
                                         <li><a onClick={() => router.push('/about-us')}> About Us</a></li>
                                         <li><a onClick={() => router.push('/contact-us')}> Help Desk</a></li>
-                                        <li><a onClick={() => router.push('/privacy')}> Privacy Policy</a></li>
+                                        {/* <li><a onClick={() => router.push('/privacy')}> Privacy Policy</a></li> */}
                                     </ul>
                                 </div>
                             </div>

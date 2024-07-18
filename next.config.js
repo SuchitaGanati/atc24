@@ -11,7 +11,7 @@ module.exports = {
 
     },
     env:{
-        API_MAIL_PATH:"https://speedtrack.co.in/api/react/apurva"
+        API_MAIL_PATH:"https://speedtrack.co.in/api/react/sendMail"
     },
 
    

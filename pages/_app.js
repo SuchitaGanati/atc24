@@ -36,19 +36,14 @@ function MyApp({ Component, pageProps }) {
 
                     <Head>
                         <link rel="icon" type="image/png" sizes="77x32" href="/favicon.png" />
-                        <title>Expert Engineering Solutions for Marine and Industrial Needs | Apurva Engineering</title>
+                        <title>ATC Industries | Premier Engineering Polymer Components Manufacturer</title>
                         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
                         <meta name="language" content="English" />
-                        <meta name="title" content="Expert Engineering Solutions for Marine and Industrial Needs | Apurva Engineering" />
-                        <meta name="description" content="Apurva Engineering offers comprehensive solutions for marine and industrial engine repairs, steering marine systems, hydraulic systems, marine transmissions, windlass servicing, valves, pumps, pipeline services, and manufacturing of equipment spares including hydraulic jacks, power packs, cylinders, control valves, and more. Trusted brands like ZF, Kirloskar, FADA, and Advance. Contact us for reliable and efficient services."/>
-                        <meta name="keywords" content="Apurva Engineering;marine and industrial engine repairs; Marine engine repairs;Industrial engine repairs;Steering marine system maintenance;Hydraulic system servicing;
-                            Marine transmissions repair;Windlass servicing;Valve and pump maintenance;Pipeline services;
-                            Equipment spares manufacturing;Hydraulic jacks repair;Hydraulic power packs maintenance;
-                            Hydraulic cylinders servicing;Direction control valves repair;Unloader valves maintenance;
-                            Motors and pumps servicing;ZF transmission repairs;Kirloskar pneumatic services;
-                            FADA equipment maintenance;Advance machinery servicing;Marine and industrial engineering solutions" 
+                        <meta name="title" content="ATC Industries | Premier Engineering Polymer Components Manufacturer" />
+                        <meta name="description" content="ATC Industries, a member of the Shah Group of Companies, specializes in manufacturing high-quality engineering polymer components for OEMs in the home appliances, telecom equipment, and automobile sectors. Since 1996, we have provided precision-engineered solutions through injection molding, extrusion, blow molding, and thermoforming processes. Discover our commitment to quality and customer satisfaction with innovative solutions tailored to your needs."/>
+                        <meta name="keywords" content="ATC Industries, Shah Group of Companies, Engineering polymer components, Injection molding, Extrusion, Blow molding, Thermoforming, HF-welded fabric parts, OEM solutions, Home appliances components, Telecom equipment parts, Automobile sector components, Precision-engineered solutions, Multi-processing capabilities, PA, PAC, ABS, HIPS, POM, PP, PE, PU, TPE, Thermoformed microwave antenna radomes, Localized radomes India, Plastic fasteners for radomes, Cable fastening products, Fabric radomes, Polycarbonate flute board radomes, Localization project initiative, Kit items, parts, packaging solutions, Cable assemblies, Corrugated tubes, High-quality products, Customer satisfaction, Continuous system improvement, Innovative solutions, Benchmark supplier, Value-added processes, Water inlet hoses, Water exhaust hoses, Refrigerator drain hoses, Extruded and fabricated profiles, Split air conditioner drain pipe assembly, Precision engineering plastic components, Vent kit for clothes dryers, Filter guard for clothes dryers, Filter air cleaner for front-loading clothes dryers, Gutter for FLT clothes washing machine, Stirrers for FLT clothes washers, Adjustable foot for FLT clothes washers, Faucet for water purifier, Connecting elbow for FLT clothes washers, Components for domestic water purifiers, Cable and wire fasteners, Press fit fastening devices, Grommets for power cords, Cable marking ferrules and ties, Radomes for telecom sector, Thermoformed EPS pallets, HIPS sheet material pallets, Lightweight durable pallets, Sustainable packaging solutions." 
                             />
-                        <meta name="author" content="Apurva Engineering, Goa" />
+                        <meta name="author" content="ATC Industries" />
                         <meta name="revisit-after" content="15 days" />
                         <meta name="viewport" content="initial-scale=1.0, width=device-width" />
                    </Head>

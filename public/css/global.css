@@ -16082,3 +16082,6 @@ width: 40px;
 .justify-center{
    justify-content: center;
 }
+.vision-box p{
+   margin: 0;
+}

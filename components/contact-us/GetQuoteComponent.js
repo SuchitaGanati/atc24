@@ -18,9 +18,11 @@ const GetQuoteComponent = () => {
         setRole(e.target.value)
       };
     const onFinish =async (values) => {
-        console.log('Success:', values);
+        // console.log('Success:', values);
         //sendEmail()
         const string={
+                from: "Inquiry@camsoft.co.in",
+                to: "dabot3223@gmail.com",
                 userName: values.name,
                 email: values.email,
                 number: values.phone,
@@ -28,7 +30,7 @@ const GetQuoteComponent = () => {
         }
         Axios.post('api/sendEmail',{data:string})
         .then(({data})=>{
-            console.log('maildata',data)
+            // console.log('maildata',data)
                 if(data=='1'){
                     form.resetFields()
                     message.success({
