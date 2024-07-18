@@ -65,7 +65,23 @@
   .abt_his {
     padding: 40px 0px;
   }
+  .hoverable {
+    transition: transform 0.3s ease;
+    width: 800px;
+  }
+  .hoverable:hover {
+    transform: scale(1.05);
+  }
+  .image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   @media (max-width: 476px) {
+.hoverable{
+    width: 800px;
+    gap: 70px;
+}
     .butclass {
         padding: 20px;
     display: grid;

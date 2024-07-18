@@ -5,20 +5,68 @@ function PrivacyComponent() {
 
     <div className='container disc-clas'>
          <div className="head-block">
-                                    <h4 className="w-title">Disclaimer</h4>
+                                    <h4 className="w-title">Introduction
+                                    </h4>
                                 </div>
                                 <div >
-                                    <p>The information provided on the Apurva Engineering website is for general informational purposes only. While we strive to keep the information up to date and accurate, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose. 
+                                    <p>Welcome to ATC Industries, a Proud Member of THE SHAH GROUP OF COMPANIES. We value your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
+
 </p>
-<p>Any reliance you place on such information is therefore strictly at your own risk. In no event will we be liable for any loss or damage including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.
+{/*<p>Any reliance you place on such information is therefore strictly at your own risk. In no event will we be liable for any loss or damage including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.
 </p>
 <p>Through this website, you may be able to link to other websites which are not under the control of Apurva Engineering. We have no control over the nature, content, and availability of those sites
-</p>
+</p>*/}
                                 </div>
                                 <div className="head-block">
-                                    <h4 className="w-title">Terms of Use</h4>
-                                </div>
-                                <div>
+                                    <h4 className="w-title">Information We Collect
+                                    </h4></div>
+                                    <p>We may collect the following types of information:
+                                    </p>
+                                    <ul><li><b>Personal Identification Information:</b> Name, email address, phone number, and other contact details.</li>
+                                    <li><b>Technical Data:</b> IP address, browser type and version, time zone setting, browser plug-in types and versions, operating system and platform, and other technology on the devices you use to access this website.
+                                    </li>
+                                    <li><b>Usage Data:</b> Information about how you use our website, products, and services.
+                                    </li>
+                                    <li><b>Marketing and Communications Data:</b> Your preferences in receiving marketing from us and your communication preferences.
+                                    </li></ul>
+
+                                    <div className="head-block">
+                                    <h4 className="w-title">How We Use Your Information
+                                    </h4></div>
+                                    <p>We use the information we collect in the following ways:
+                                    </p>
+                                    <ul><li><b>To Provide and Improve Our Services:</b> We use your information to deliver the services you request, improve our services, and develop new services.</li>
+                                    <li><b>To Communicate with You:</b>We may use your contact information to send you updates, newsletters, and other communications.</li>
+                                    <li><b>To Personalize Your Experience: </b> We use your information to personalize your experience and provide you with content and services tailored to your interests.
+                                    </li>
+                                    <li><b>To Maintain Security: </b> We use your information to protect our services and website from fraud and abuse.
+                                    </li></ul>
+
+                                    <div className="head-block">
+                                    <h4 className="w-title">Sharing Your Information
+                                    </h4></div>
+                                    <p>We do not sell, trade, or otherwise transfer your personal identification information to outside parties except as described below:
+                                    </p>
+
+                                    <ul><li><b>Service Providers:</b>We may share your information with trusted third-party service providers who assist us in operating our website, conducting our business, or providing services to you.
+                                    </li>
+                                    <li><b>Legal Requirements:</b>We may disclose your information if required by law or in response to a valid request by public authorities.
+</li></ul>
+<div className="head-block">
+                                    <h4 className="w-title">Cookies and Tracking Technologies
+                                    </h4></div>
+                                    <p>We use cookies and similar tracking technologies to track activity on our website and hold certain information. Cookies are files with a small amount of data which may include an anonymous unique identifier. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.
+                                    </p>
+
+                                    <div className="head-block">
+                                    <h4 className="w-title">Your Data Protection Rights
+                                    </h4></div> 
+                                    <p>Depending on your location, you may have the following rights regarding your personal data:   </p>
+                                    <ul><li><b>Access:</b>You have the right to request copies of your personal data.
+                                    </li>
+                                    <li><b>Rectification:</b>You have the right to request that we correct any information you believe is inaccurate or complete information you believe
+                                    </li></ul>
+                                {/*<div>
                                     <p>Welcome to the Apurva Engineering website (the "Site"). By accessing or using the Site, you agree to comply with and be bound by the following terms and conditions of use. Please read these terms carefully before using the Site.
 </p>
 <ul>
@@ -119,7 +167,7 @@ We may also disclose your personal information:
 
 
 
-</p>
+</p>*/}
     </div>
   )
 }

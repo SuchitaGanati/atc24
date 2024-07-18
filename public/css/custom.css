@@ -2500,6 +2500,7 @@ background-color: #cf2030;
     font-size: 35px;
     margin-bottom: 10px;
     line-height: 41px;
+    color: #000;
 }
 .head-block .w-title1,.head-block1 .w-title1{
     font-size: 20px;
@@ -2522,7 +2523,7 @@ background-color: #cf2030;
     position: absolute;
     display: inline-block;
     bottom: -9px;
-    width: 240px;
+    width: 200px;
     height: 1px;
     background: #0000004d;
     left: 0px;
@@ -2714,7 +2715,7 @@ background-color: #cf2030;
     content: "";
     position: relative;
     display: inline-block;
-    bottom: -83px;
+    bottom: -53px;
     width: 120px;
     height: 1px;
     background: #1f445b;

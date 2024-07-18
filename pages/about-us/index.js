@@ -12,6 +12,8 @@ import AboutHistoryComponent from '../../components/about-us/AboutHistoryCompone
 import ClientsComponent from '../../components/clients/ClientsComponent'
 import ReviewComponent from '../../components/Home/getInTouch/ReviewComponent';
 import AboutApurvaComponent from '../../components/about-us/AboutApurvaComponent';
+import VisionAndMission from '../../components/about-us/VisionAndMission';
+import  Certificate  from '../../components/about-us/Certificate';
 const index = () => {
  
   return (
@@ -20,13 +22,13 @@ const index = () => {
     <AboutIhmComponent/>
     <AboutApurvaComponent />
     <VisionComponent/>
-    <div style={{display:'flex'}}>
-    <AboutLeadershipComponent />
+    <VisionAndMission/>
+    {/* <AboutLeadershipComponent /> */}
     {/*<AboutNetworkComponent />*/}
     {/* <AboutGetToComponent /> */}
-    <MissionComponent />
-    </div>
+    {/* <MissionComponent /> */}
     {/* <ClientsComponent/> */}
+    <Certificate />
     <ReviewComponent/>
     </>
     

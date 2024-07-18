@@ -4,11 +4,13 @@ import { Button } from 'antd';
 
 const AboutLeadershipComponent = () => {
   return (
-    <div className={` ${styles.lead} bg-light-white lead `} >
-      <div className={styles.new_C}>
-      <div className="container ">
+    // <div className={` ${styles.lead} `} >
+    //   <div className={styles.new_C}>
+    //   <div className="container ">
+    <div style={{}}  className={styles.hoverable}>
+     
       <div className='head-block pt-6'>
-              <b className="w-title">Our vision</b> </div>
+              <div className="w-title">Our vision</div> </div>
               
               
               <p /*className="w-title1"*/className={`pt-3 ${styles.fon}`}>At ATC Industries, our vision is centered on becoming our customer’s first choice by providing: </p> 
@@ -24,14 +26,15 @@ const AboutLeadershipComponent = () => {
           <b className={`pt-3 ${styles.fon}`}>Establishing Value Addition Processes:</b>
           <p>We are committed to establishing value-added processes that enhance efficiency and deliver tangible benefits to our customers.
           </p>
+          </div>
           
 
 
 
-          {/* <Button>Meet Our team</Button> */}
-        </div>
-        </div>
-      </div>
+          //  <Button>Meet Our team</Button> 
+      //   </div>
+      //   </div>
+      // </div>
   )
 }
 

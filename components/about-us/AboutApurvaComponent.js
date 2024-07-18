@@ -22,15 +22,20 @@ function AboutApurvaComponent() {
                                 <div className="acco-container" ref={lazyRoot}>
                                     <ul className="accordion-group">
                                         <li className={`lazy bu-1 ${id == 'bu-1' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-1')}>
-                                            <img src="/images/qaulity.jpg" alt="" />
+                                            <img src="/images/qaulity3.jpg" alt="" />
                                             <div className="accordion-overlay"></div>
                                             <h3>Quality Assurance<i className="fa fa-long-arrow-right" aria-hidden="true"></i></h3>
                                             <section><article>
                                                 <h4>Quality Assurance</h4>
-                                                <p>1. quality assurance 2. techniques 3. preventive measures  4.oem collaboration</p></article>
+                                                <ul>
+                                                <p><b>Quality Assurance:</b> We follow strict norms in production and inspection to deliver defect-free products.</p>
+<p><b>Techniques:</b> Advanced methods like SPC, FMEA, and 5S ensure top-quality practices. </p>
+<p><b>Preventive Measures:</b> Horizontal deployment ensures consistent quality across product lines. </p>
+<p><b>OEM Collaboration:</b>Direct online links with OEMs maintain alignment with their standards.
+</p></ul></article>
                                             </section></li>
                                         <li className={`lazy bu-2 ${id == 'bu-2' ? 'out' : ''} `} onMouseOver={() => onMouseOverHandle('bu-2')}>
-                                            <img src="/images/qaulity2.jpg" alt="" /><div className="accordion-overlay"></div>
+                                            <img src="/images/qaulity3.jpg" alt="" /><div className="accordion-overlay"></div>
                                             <h3>Deflection Testing And Tensile Testing<i className="fa fa-long-arrow-right" aria-hidden="true"></i></h3><section>
                                                 <article><h4>Deflection Testing And Tensile Testing</h4>
                                                 <p><strong>Purpose:</strong> These tests evaluate the strength and flexibility of materials used in our products.</p>
@@ -62,7 +67,9 @@ function AboutApurvaComponent() {
 </p></article>
                                             </section></li></ul></div></div></div></div></div></div>
         </div>
-    )
+        
+
+   )
 }
 
 export default AboutApurvaComponent
