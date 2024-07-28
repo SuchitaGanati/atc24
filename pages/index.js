@@ -8,6 +8,7 @@ import AboutNetworkComponent from '../components/about-us/AboutNetworkComponent'
 import AboutGetToComponent from '../components/about-us/AboutGetToComponent';
 import TabOneComponent from '../components/Home/forCompanies/TabOneComponent';
 import CompaniesComponent from '../components/Home/forCompanies/CompaniesComponent';
+import EngineerProducts from '../components/Home/EngineerProducts';
 const index = () => {
   return (
     <>
@@ -17,7 +18,7 @@ const index = () => {
       {/* <TrialComponent /> */}
       {/* <CompaniesResponsiveComponent /> */}
       {/* <ProductComponent/> */}
-
+      <EngineerProducts />
       {/* <StandForComponent/> */}
       {/* <NetworkComponent /> */}
       {/* <QualitySectionComponent/> */}

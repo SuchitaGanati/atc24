@@ -55,7 +55,8 @@ const MainNavBarComponent =()=>{
                     <TopExtraNavComponent isFixed={isFixed}/>
                     <div className='container logo_middle clearfix' style={{display:isFixed!==null?'none':'block', height:"100px"}}>
                         <div className="logo-header mostion logo-dark">
-                            <a >
+                            
+                            <a onClick={() => router.push('/')}>
                                 <img src='/images/logo/aplogo.png' alt="logo" /> 
     
                                 </a>

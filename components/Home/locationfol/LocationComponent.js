@@ -17,7 +17,7 @@ function LocationComponent() {
       {/* <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15387.833115413032!2d73.9307656!3d15.3787457!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfb934ade25ccd%3A0xd824bf39bd5c56d4!2sATC%20INDUSTRIES!5e0!3m2!1sen!2sin!4v1721110166460!5m2!1sen!2sin" ></iframe> */}
       {/* <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3847.9437643787637!2d73.97728967488787!3d15.325290985251547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfb107bc92e4eb%3A0xd6e6d0fe28b6fdd7!2sSolva%20Rd%2C%20Camorlim%2C%20Goa%20403718!5e0!3m2!1sen!2sin!4v1712741642472!5m2!1sen!2sin" ></iframe> */}
       </div>
-  )
+  ) 
   const unit2= (
     <div className='map'>
       <img src='/images/about-us/unit2.jpg' />
@@ -42,7 +42,7 @@ function LocationComponent() {
             <strong>Address<p>G/11 JIGISHA BLDG MARGAO GOA</p>
             </strong></li>
             {/* <li><i className="ti-mobile"></i><strong>Phone</strong><p>7841069245</p></li>
-            </div>
+            </div> 
             <div>
       <li><i className="ti-email"></i><strong>Email</strong><p>admin@apurvaengineering.com</p></li> */}
     </div>
