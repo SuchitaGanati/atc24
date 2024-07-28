@@ -3983,6 +3983,11 @@ text-decoration: underline;
         background-color: #517c97;
         width: 430px;
     }
+    @media screen and (min-width: 400px) and (max-width: 900px) {
+        .get-class .ant-btn-primary {
+            width: 227px;
+        }
+    }
     .get-class .anticon {
         vertical-align: 1px;
         
