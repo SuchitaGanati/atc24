@@ -38,8 +38,10 @@ function MachinesComponent() {
 
   return (
     <>
+    <div className="kam-bnr-inr bg-pt about-breadcumb">
+    <div className="container">
     <div className='spare-pro'>
-    <div className='container'>
+   
         {/*<Tabs defaultActiveKey='0' tabPosition={width<900?'top':'left'}>
           <TabPane tab={'HOME APPLIANCES'} key={0}>*/}
             
@@ -63,6 +65,8 @@ function MachinesComponent() {
         }
       </div>
     </div>
+    </div>
+    
     </>
   )
 }
